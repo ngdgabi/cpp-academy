@@ -1,0 +1,26 @@
+{
+  "academy": "C++ Academy",
+  "slug": "cpp-academy",
+  "mode": "prelaunch",
+  "currencies": {
+    "hu": "HUF",
+    "en": "USD",
+    "zh": "CNY"
+  },
+  "products": {
+    "pro_builder": {
+      "monthly_price_id": "price_cpp-academy_pro_mo",
+      "annual_price_id": "price_cpp-academy_pro_yr"
+    },
+    "team_academy": {
+      "monthly_price_id": "price_cpp-academy_team_mo",
+      "annual_price_id": "price_cpp-academy_team_yr",
+      "min_seats": 5
+    }
+  },
+  "promo_codes": [
+    "CPPLAUNCH25",
+    "BUDAPEST2026",
+    "NGDALLACCESS"
+  ]
+}
